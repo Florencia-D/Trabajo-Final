@@ -12,7 +12,7 @@ async function testEmail() {
 
   const mailOptions = {
     from: `"Soporte" <${process.env.EMAIL_USER}>`,
-    to: process.env.EMAIL_USER, // te lo envías a vos mismo
+    to: process.env.EMAIL_USER, 
     subject: "Prueba de correo",
     text: "¡Hola! Esto es un test de envío de correo desde Node.",
   };

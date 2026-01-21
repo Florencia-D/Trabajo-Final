@@ -1,4 +1,3 @@
-// src/components/Sidebar.jsx
 import React, { useEffect } from "react";
 import {
   LayoutGrid, Inbox, Wrench, Boxes, LineChart, Receipt, ShieldCheck,

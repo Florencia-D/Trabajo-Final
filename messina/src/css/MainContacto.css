@@ -1,5 +1,4 @@
 .main-contacto {
-  /* font-family: 'Nixie Uno ';  */
    font-family: "Montserrat", sans-serif;
   width: 100%;
   color: #333;
@@ -16,7 +15,7 @@
   justify-content: center;
   text-align: center;
   overflow: hidden;
-  padding: 0 20px; /* espacio lateral para que el texto no toque los bordes */
+  padding: 0 20px; 
 }
 
 .hero-contacto::before {
@@ -26,15 +25,15 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(100, 100, 100, 0.6);/* overlay oscuro */
+  background: rgba(100, 100, 100, 0.6);
   z-index: 0;
-  filter: blur(4px); /* difuminado de la imagen */
+  filter: blur(4px); 
 }
 
 .hero-contacto .overlay {
   position: relative;
-  z-index: 1; /* texto encima del overlay */
-  max-width: 800px; /* controla el ancho del texto */
+  z-index: 1;
+  max-width: 800px; 
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -228,12 +227,10 @@
 
 .card p {
   display: flex;
-  align-items: center; /* icono y texto verticalmente centrados */
-  gap: 8px;            /* espacio entre icono y texto */
+  align-items: center; 
+  gap: 8px;           
   margin: 8px 0;
   font-size: 1.1rem;
-
-  /* Texto alineado a la izquierda */
   text-align: left;
   width: 100%;
 }
@@ -250,21 +247,4 @@
 .card p a.icon:hover {
   color: #001f5c;
 }
-/*//////////NO VA ! ES EL CSS DE LA IMAGEN */
-/* .image-card {
-  width: 450px;     
-  height: 100%;        
-  border: none;       
-  border-radius: 6px; 
-  overflow: hidden;   
-  padding: 0;          
-  background: transparent;
-  box-shadow: none;    
-}
 
-.image-card img {
-  width: 100%;        
-  height: 100%;     
-  object-fit: cover;  
-  display: block;     
-} */

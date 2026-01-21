@@ -1,4 +1,3 @@
-// src/components/LoginModal.jsx
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
@@ -73,7 +72,7 @@ const handleLogin = async () => {
       if (data.user.rol === "admin") {
         navigate("/home-dashboard");
       } else {
-        navigate("/"); // cliente → home
+        navigate("/"); 
       }
 
       onClose();

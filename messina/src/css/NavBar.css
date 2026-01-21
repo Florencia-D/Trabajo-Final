@@ -3,7 +3,6 @@
   position: sticky;
   top: 0;
   z-index: 1000;
-  /* font-family: 'Nixie Uno'; */
  font-family: "Montserrat", sans-serif;
   background: linear-gradient(to bottom, #005598, #00355e);
   color: white;
@@ -22,10 +21,6 @@
 
 .nav-content {
   display: flex;
-  /* justify-content: center;
-  align-items: center; */
-
-
 }
 
 .nav-links {
@@ -58,7 +53,6 @@
   left: -40px;
   transform: translateY(-50%);
   width: 50px;
-  /* background: rgba(0, 53, 94, 0.5); */
     background: linear-gradient(to bottom, #005598, #00355e);
   backdrop-filter: blur(8px);
   display: flex;

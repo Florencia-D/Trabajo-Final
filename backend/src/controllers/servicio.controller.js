@@ -1,4 +1,3 @@
-// src/controllers/servicio.controller.js
 import { PrismaClient } from "@prisma/client";
 import { enviarEmailIngreso } from "../services/email.service.js";
 

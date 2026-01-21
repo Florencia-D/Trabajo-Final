@@ -54,7 +54,7 @@ export const loginUser = async (req, res) => {
     id_usuario: user.id_usuario,
     Nombre: user.Nombre,
     Email: user.Email,
-    rol: user.rol, // <-- enviar el rol
+    rol: user.rol,
   },
   token,
 });
@@ -87,7 +87,7 @@ const email = req.body.Email || req.body.email;
     );
 
     // Guardar el token y fecha de expiración en la base
-    const expires = new Date(Date.now() + 15 * 60 * 1000); // 15 minutos
+    const expires = new Date(Date.now() + 15 * 60 * 1000); 
     await pool.query(
       "UPDATE Usuarios SET reset_token = ?, reset_token_exp = ? WHERE id_usuario = ?",
       [token, expires, user.id_usuario]

@@ -16,7 +16,7 @@ const normalizeImg = (raw) => {
 export default function ProductCard({ id, img, name, brand, model, sku, price, onAdd,}) {
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
-  const [showLoginModal, setShowLoginModal] = useState(false); // para abrir login
+  const [showLoginModal, setShowLoginModal] = useState(false); 
 
   const { usuario } = useAuth(); // usuario logueado
 
@@ -24,7 +24,7 @@ export default function ProductCard({ id, img, name, brand, model, sku, price, o
 
   const handleAdd = () => {
     if (!usuario) {
-      // Usuario no logueado → abrir login
+      // Usuario no logueado
       setShowLoginModal(true);
       return;
     }

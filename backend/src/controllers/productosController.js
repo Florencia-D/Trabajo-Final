@@ -119,19 +119,7 @@ export const actualizarProducto = async (req, res) => {
       id_stock = ?
       WHERE id_producto = ?`,
       [
-        Nombre_producto,
-        Descripcion,
-        Marca,
-        Modelo,
-        Imagen,
-        N_serie,
-        Estado,
-        Precio,
-        id_categoria,
-        id_stock,
-        id,
-      ]
-    );
+        Nombre_producto,   Descripcion,  Marca,   Modelo,  Imagen,  N_serie,  Estado,  Precio, id_categoria, id_stock, id, ] );
 
     if (result.affectedRows === 0) {
       return res.status(404).json({ message: "Producto no encontrado" });

@@ -7,7 +7,7 @@ import {
   cambiarEstado,
   listarComentarios,
   agregarComentario,
-  enviarComprobanteEmail,   // 👈 NUEVO
+  enviarComprobanteEmail,  
 } from "../controllers/servicio.controller.js";
 
 const router = Router();

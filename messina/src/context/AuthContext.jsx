@@ -9,16 +9,6 @@ export const AuthProvider = ({ children }) => {
   const [showReset, setShowReset] = useState(false);
   const [resetToken, setResetToken] = useState("");
 
-  // Normaliza cualquier usuario que venga de login o localStorage
-  // const normalizeUser = (user) => {
-  //   if (!user) return null;
-  //   return {
-  //     id: user.id || user.id_usuario || null,
-  //     nombre: user.nombre || user.Nombre || "Usuario",
-  //     email: user.email || user.Email || "",
-  //     token: user.token || "",
-  //   };
-  // };
   const normalizeUser = (user) => {
   if (!user) return null;
   return {
@@ -26,7 +16,7 @@ export const AuthProvider = ({ children }) => {
     nombre: user.nombre || user.Nombre || "Usuario",
     email: user.email || user.Email || "",
     token: user.token || "",
-    role: user.role || user.rol || "cliente", // ✅ agregar role
+    role: user.role || user.rol || "cliente", 
   };
 };
 

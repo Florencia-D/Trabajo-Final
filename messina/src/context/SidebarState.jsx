@@ -1,4 +1,3 @@
-// src/context/SidebarState.jsx
 import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { STORAGE_KEYS } from "../constants/ui";
 

@@ -1,4 +1,3 @@
-// src/components/HeaderGlass.jsx
 import React from "react";
 import {
   Search,

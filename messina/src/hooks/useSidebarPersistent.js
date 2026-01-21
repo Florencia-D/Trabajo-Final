@@ -1,4 +1,3 @@
-// src/hooks/useSidebarPersistent.js
 import { useEffect, useState, useCallback } from "react";
 import { STORAGE_KEYS } from "../constants/ui";
 

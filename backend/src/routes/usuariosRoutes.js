@@ -3,7 +3,6 @@ import { obtenerUsuarios, obtenerUsuarioPorId, crearUsuario, actualizarUsuario, 
 
 const router = express.Router();
 
-// Rutas CRUD
 router.get("/usuarios", obtenerUsuarios);          
 router.get("/usuarios/:id", obtenerUsuarioPorId);    
 router.post("/usuarios", crearUsuario);              

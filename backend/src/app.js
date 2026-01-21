@@ -1,4 +1,4 @@
-require("dotenv").config(); // carga variables de entorno
+require("dotenv").config();
 
 import dotenv from "dotenv";
 import express from "express";
@@ -6,7 +6,7 @@ import cors from "cors";
 import morgan from "morgan";
 import productosRoutes from "./routes/productosRoutes.js";
 import categoriasRoutes from "./routes/categoriasRoutes.js";
-import "./config/db.js"; // conectar DB
+import "./config/db.js"; 
 
 dotenv.config();
 
@@ -16,7 +16,7 @@ const cors = require("cors");
 const routes = require("./routes");
 
 
-// Crear instancia de express
+//  instancia de express
 const app = express();
 
 // Middlewares globales
@@ -49,8 +49,6 @@ app.get("/ping", (req, res) => {
 
 // Raíz
 app.get("/", (_req, res) => res.send("API Biblioteca OK"));
-
-
 
 
 

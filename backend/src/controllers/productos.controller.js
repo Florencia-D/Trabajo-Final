@@ -1,4 +1,3 @@
-// src/controllers/productos.controller.js
 import { prisma } from "../config/prisma.js";
 
 // GET /api/productos
@@ -40,16 +39,7 @@ export const obtenerProductoPorId = async (req, res) => {
 export const crearProducto = async (req, res) => {
   try {
     const {
-      Nombre_producto,
-      Descripcion,
-      Marca,
-      Modelo,
-      Imagen,
-      N_serie,
-      Precio,
-      id_categoria,
-      id_stock,
-    } = req.body;
+      Nombre_producto, Descripcion, Marca, Modelo, Imagen, N_serie, Precio, id_categoria, id_stock, } = req.body;
 
     if (!Nombre_producto || !Precio) {
       return res

@@ -1,8 +1,6 @@
 
 import { Receipt, Scale, LayoutDashboard, Wrench, GraduationCap, ShieldCheck, Headset,} from "lucide-react";
 
-
-
 const MainAsesoramiento = () => {
  const tiposAsesoramiento = [
     {

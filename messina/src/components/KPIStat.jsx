@@ -1,4 +1,3 @@
-// src/components/KPIStat.jsx
 import React from "react";
 
 export default function KPIStat({ label, value, icon: Icon, helper }) {
@@ -17,7 +16,6 @@ export default function KPIStat({ label, value, icon: Icon, helper }) {
           )}
         </div>
 
-        {/* ⬇️ solo renderiza el icono si viene */}
         {Icon && (
           <div className="shrink-0 rounded-full bg-white/10 p-3">
             <Icon className="w-5 h-5" />

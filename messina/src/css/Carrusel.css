@@ -50,8 +50,8 @@
   height: 180px;
   object-fit: cover;
   margin: 0 1.5rem;
-  border-radius: 0; /* quita esquinas redondeadas */
-  box-shadow: none; /* quita sombra */
+  border-radius: 0; 
+  box-shadow: none;
   transition: transform 0.3s ease;
 }
 

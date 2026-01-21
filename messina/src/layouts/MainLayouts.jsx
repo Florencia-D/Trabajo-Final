@@ -1,12 +1,11 @@
-// src/layouts/MainLayout.jsx
 import Sidebar from "../components/Sidebar";
-import HeaderGlass from "../components/HeaderGlass"; // si lo usás
+import HeaderGlass from "../components/HeaderGlass"; 
 import useSidebarPersistent from "../hooks/useSidebarPersistent";
 import { SIDEBAR_WIDTH } from "../constants/ui";
 import { Outlet } from "react-router-dom";
 
 export default function MainLayout() {
-  const { collapsed, toggle } = useSidebarPersistent(true); // ✅ arranca colapsada
+  const { collapsed, toggle } = useSidebarPersistent(true); 
 
   return (
     <div className="min-h-dvh bg-gradient-to-br from-[#0b1b2b] via-[#0e2a42] to-[#1b2430] text-white">
