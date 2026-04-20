@@ -76,6 +76,8 @@ const total = items.length
     );
   }
 
+  
+
   return (
     <div className="bg-[#F4F5F7] min-h-[calc(100vh-96px)]">
       <div className="max-w-6xl mx-auto px-4 py-8 md:py-10 space-y-6">

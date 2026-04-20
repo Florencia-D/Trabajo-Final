@@ -160,9 +160,13 @@
 // }
 
 
+//-----------------------------------------------------------------ultimo
+
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { useCart } from "../store/cart.store.js";
+import Header from "../components/Header.jsx";
+import Footer from "../components/Footer.jsx";
 
 const API_BASE = "http://localhost:8000";   // si usás proxy, podés dejar solo "/api"
 const API_URL = `${API_BASE}/api/productos`;
@@ -254,7 +258,9 @@ export default function ProductDetail() {
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 py-10">
+    <>
+    <Header/>
+     <div className="max-w-5xl mx-auto px-4 py-10">
       {/* MIGAS */}
       <nav className="mb-4 text-sm">
         <Link to="/productos" className="text-[#005598] hover:underline">
@@ -318,5 +324,7 @@ export default function ProductDetail() {
         </div>
       </div>
     </div>
+    <Footer/>
+    </>
   );
 }

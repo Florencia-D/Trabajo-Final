@@ -4,6 +4,7 @@ import { useAuth } from "../context/AuthContext";
 import "../css/Login.css";
 import { useCart } from "../store/cart.store";
 
+
 const LoginModal = ({ onClose, onGoRegister }) => {
   const { login, openRecuperoModal } = useAuth();
   const [email, setEmail] = useState("");

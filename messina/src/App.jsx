@@ -36,6 +36,10 @@ import { AuthProvider, AuthContext } from "./context/AuthContext";
 import RecuperoContraseña from "./components/RecuperoContraseña";
 import ResetContraseña from "./components/ResetContraseña";
 
+
+
+import RoleRedirect from "./components/RoleRedirect.jsx"
+
 function AppContent() {
   const { showRecupero, closeRecuperoModal, showReset, closeResetModal, resetToken } = useContext(AuthContext);
   const [showSplash, setShowSplash] = useState(true);
